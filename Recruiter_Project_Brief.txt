@@ -1,0 +1,21 @@
+COMPUTATIONAL SOCIAL SCIENCE — PORTFOLIO PROJECT
+
+Project: Economic Anxiety and Online Public Discourse
+Type: Synthetic-data portfolio demonstration
+
+Objective:
+Demonstrate how computational methods can be integrated with social-science research to study public economic sentiment.
+
+Methods:
+Python/pandas/NumPy; NLP and TF-IDF; sentiment prediction; regression; topic network analysis; visualization; reproducibility.
+
+Research questions:
+1. How are inflation, unemployment and policy rates associated with sentiment?
+2. Which economic topics tend to co-occur?
+3. Can text features predict sentiment?
+
+Ethics:
+The dataset is synthetic. A real-data version would require platform-compliant collection, privacy protection, sampling documentation and validation.
+
+Recruiter takeaway:
+End-to-end ability to formulate a social-science question, structure data, apply computational methods, estimate relationships, visualize patterns and document a reproducible workflow.
